@@ -178,7 +178,7 @@ fill="#ff7aa2"/>
 </section>
 
 <!-- HINT -->
-<div class="hint" id="hint">“No” seems a bit shy 😈</div>
+<div class="hint" id="hint">Can't Say No</div>
 
 <section class="result" id="result">
 <h2>YAY! 🎉</h2>
